@@ -1,7 +1,7 @@
 # 几何天气 (GeometricWeather) 动态壁纸动态资源提取
 
 ## 项目概述
-![image_20260524_103519_714.png](https://codehub.910500.xyz/cshll/geometric-weather-animations/src/branch/main/image_20260524_103519_714.png)
+![image_20260524_103519_714.png](https://codehub.910500.xyz/cshll/geometric-weather-animations/raw/branch/main/image_20260524_103519_714.png)
 ![demo.mp4](https://codehub.910500.xyz/cshll/geometric-weather-animations/src/branch/main/demo.mp4)
 
 本项目从 [GeometricWeather](https://github.com/WangDaYeeeeee/GeometricWeather) 开源天气应用中提取了所有动态壁纸的动画实现代码和资源配置。
